@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Carga de Notas</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>Sistema de Carga de Notas</h1>
+    </header>
+
+    <div class="container">
+        <div class="form-card">
+            <h2>Ingresar Nota</h2>
+            <form id="notaForm">
+                <div class="form-group">
+                    <label for="alumno">Nombre del Alumno</label>
+                    <input type="text" id="alumno" name="alumno" required placeholder="Ej. Juan Pérez">
+                </div>
+                <div class="form-group">
+                    <label for="materia">Materia</label>
+                    <input type="text" id="materia" name="materia" required placeholder="Ej. Matemáticas">
+                </div>
+                <div class="form-group">
+                    <label for="nota">Calificación</label>
+                    <input type="number" step="0.01" id="nota" name="nota" required placeholder="Ej. 9.5">
+                </div>
+                <button type="submit">Guardar Nota</button>
+            </form>
+        </div>
+
+        <div class="table-card">
+            <h2>Registro de Notas</h2>
+            <table>
+                <thead>
+                    <tr>
+                        <th>ID</th>
+                        <th>Alumno</th>
+                        <th>Materia</th>
+                        <th>Nota</th>
+                        <th>Acción</th>
+                    </tr>
+                </thead>
+                <tbody id="tablaNotas">
+                    </tbody>
+            </table>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
